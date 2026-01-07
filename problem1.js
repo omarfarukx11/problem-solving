@@ -4,6 +4,8 @@
 
 
 const reverseString = (string) => {
-   return string.split("").reverse().join("");
+    const reversed = string.split('').reverse().join("")
+    return reversed;
 }
-console.log(reverseString("hello"));
+const result = reverseString('hello')
+console.log(result)

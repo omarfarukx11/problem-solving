@@ -7,13 +7,11 @@ const cheakVowels = (string) => {
     let vowels = "a,e,i,o,u";
     let numOfVoewls = 0 ;
     for(let charector of string) {
-        if(vowels.includes(charector.toLowerCase())) {
-           numOfVoewls++;
+        if(vowels.includes(charector.toLowerCase())){
+           numOfVoewls++
         }
     }
     return numOfVoewls
  }
- const result = cheakVowels("yyyyyaaaaahhhhhOOOOO")
+ const result = cheakVowels("yyyyyaaaaahhhhhUUUUU")
  console.log(result)
-
-

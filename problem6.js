@@ -8,8 +8,8 @@ const sumOfArrayNumber = (array) => {
     for(let number of array) {
       sum = sum + number
     }
-    return number
+    return sum
  }
 
- const  result = sumOfArrayNumber([1,23,44,3,7])
+ const result = sumOfArrayNumber([1,23,44,3,7])
  console.log(result)
