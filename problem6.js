@@ -11,5 +11,9 @@ const sumOfArrayNumber = (array) => {
     return sum
  }
 
+
  const result = sumOfArrayNumber([1,23,44,3,7])
  console.log(result)
+
+
+
